@@ -8,4 +8,5 @@ The goal of this project is to build a warning system based on reinforcement lea
 
 # Navigation of this wiki
 
+* [Background Knowledge]()
 * [Data Overview](https://github.com/Anqi-Wang-aug/plant-health-warning-system/wiki/Data-Overview)
