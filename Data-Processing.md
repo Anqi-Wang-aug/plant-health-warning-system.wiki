@@ -15,6 +15,6 @@ I have to drop features that aren't related to plant health status. Such feature
 
 Hopefully these new features would entail more information on the plant health status
 
-# Other processing
+# Other
 
 Divided conductivity by 1000 to align with the conductivity unit (mm/cm) found in literatures
